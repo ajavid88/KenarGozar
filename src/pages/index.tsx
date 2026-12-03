@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import Head from "next/head";
 import { type TryChar, useIPScanner } from "~/hooks/useIPScanner";
 import { download } from "~/helpers/download";
+import { downloadLocalProbe } from "~/helpers/downloadLocalProbe";
 import {
   TableCellsIcon,
   DocumentTextIcon,
@@ -76,10 +77,10 @@ const Home: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Cloudflare Scanner | اسکنر آیپی تمیز کلودفلر</title>
+        <title>Kenargozar | اسکنر IP کلودفلر و عیب‌یابی شبکه</title>
         <meta
           name="description"
-          content="Cloudflare Scanner to find clean ip"
+          content="Kenargozar - Cloudflare IP scanner and local network diagnostics"
         />
         <link rel="icon" href="/favicon.ico" />
         <meta name="theme-color" content="#f28119" />
@@ -287,6 +288,13 @@ const Home: NextPage = () => {
                       : "cursor-not-allowed text-gray-500 transition-colors duration-300 hover:text-gray-400 ") +
                     "mx-2 h-6 w-6"
                   }
+                />
+              )}
+              {validIPs.length > 0 && (
+                <DocumentTextIcon
+                  onClick={() => downloadLocalProbe(validIPs, sniValue)}
+                  title="Download local full test (Ping / TCP / TLS / HTTP)"
+                  className="mx-2 h-6 w-6 cursor-pointer text-blue-600 transition-colors duration-300 hover:text-blue-500"
                 />
               )}
               {/*<DocumentTextIcon

@@ -1,0 +1,5 @@
+The installer uses a marker-based Python edit to avoid brittle line-number patches.
+It inserts the helper import after the existing ~/helpers/download import and
+adds a DocumentTextIcon click action immediately before the existing commented
+DocumentTextIcon block. It is safe to run again: import/button additions are
+idempotent. It updates package identity and basic visible branding to Kenargozar.

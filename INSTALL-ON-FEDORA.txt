@@ -1,0 +1,17 @@
+Kenargozar Fedora install
+=========================
+
+Run from project root, currently expected:
+  cd ~/developer/json/kscanner
+
+If ZIP is already extracted into project root:
+  chmod +x apply-kenargozar.sh
+  ./apply-kenargozar.sh
+
+Otherwise extract the downloaded ZIP into the project root first.
+
+Then:
+  npm ci
+  npm run build
+
+The local IP tests execute on Fedora after downloading and running the generated shell script.

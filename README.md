@@ -1,5 +1,5 @@
-# kScanner
-## Cloudflare Clean IP Scanner with SNI & Port
+# Kenargozar
+## Cloudflare IP Scanner and Local Network Diagnostics
 
 ![screenshot.png](screenshot.png)
 

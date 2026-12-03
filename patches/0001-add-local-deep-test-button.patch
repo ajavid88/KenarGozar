@@ -1,0 +1,20 @@
+diff --git a/src/pages/index.tsx b/src/pages/index.tsx
+--- a/src/pages/index.tsx
++++ b/src/pages/index.tsx
+@@ -3,5 +3,6 @@
+ import { type TryChar, useIPScanner } from "~/hooks/useIPScanner";
+ import { download } from "~/helpers/download";
++import { downloadLocalProbe } from "~/helpers/downloadLocalProbe";
+ import {
+   TableCellsIcon,
+   DocumentTextIcon,
+@@ -287,1 +288,8 @@
+-              {/*<DocumentTextIcon
++              {validIPs.length > 0 && (
++                <DocumentTextIcon
++                  onClick={() => downloadLocalProbe(validIPs, sniValue)}
++                  title="Download local full test (Ping / TCP / TLS / HTTP)"
++                  className="mx-2 h-6 w-6 cursor-pointer text-blue-600 transition-colors duration-300 hover:text-blue-500"
++                />
++              )}
++              {/*<DocumentTextIcon
