@@ -95,7 +95,7 @@ const Home: NextPage = () => {
           <div className="col-lg-6 col-md-8 col-sm-12 col-xs-12 col-centered">
             <a href=".">
               <img src="img/cflogo.png?v1.1" alt="logo" />
-              <h1>اینترنت برای همه؛ یا هیچ‌کس!</h1>
+              <h1>پیداکردن آی پی های تمیز کلوادفلر برای شبکه اینترنتی</h1>
             </a>
           </div>
         </div>
@@ -105,13 +105,13 @@ const Home: NextPage = () => {
         <section className="col-lg-6 col-md-8 col-sm-12 col-xs-12 col-centered">
           <ul className="nav nav-tabs">
             <li>
-              <a href="https://ircf.space">معرفی</a>
+              <a href="https://www.turkur.ir">معرفی</a>
             </li>
             <li className="active">
-              <a href="https://scanner.github1.cloud/">اسکنر</a>
+              <a href="https://kenargozar.onrender.com">اسکنر</a>
             </li>
             <li className="pull-left">
-              <a href="https://ircf.space/contacts">تماس‌باما</a>
+              <a href="javid@wmid.com">تماس‌باما</a>
             </li>
           </ul>
           <div className="clearfix"></div>
@@ -358,7 +358,7 @@ const Home: NextPage = () => {
             <div className="pwa_icon">
               🔒 Install <b>PWA</b> <em className="text-muted">or</em> Download{" "}
               <a
-                href="https://github.com/kiomarzsss/kscanner/releases/latest"
+                href="https://gitlab.com/ajavid88/KenarGozar/releases/latest"
                 target="_blank"
               >
                 APK
@@ -366,19 +366,19 @@ const Home: NextPage = () => {
             </div>
           </div>
           <div className="clearfix"></div>©{" "}
-          <a href="https://github.com/kiomarzsss/kscanner" target="_blank">
+          <a href="https://gitlab.com/ajavid88/KenarGozar" target="_blank">
             Kiomarzsss
           </a>
-          , <a href="https://ircf.space" target="_blank">
+          , <a href="https://www.turkur.ir" target="_blank">
             IRCF
           </a>, VahidFarid, goldSrc
           <br />
             <span dir="ltr" className={"starBtn"}>
-                <GitHubButton href="https://github.com/kiomarzsss/kscanner" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-show-count="true" aria-label="Star kiomarzsss/kscanner on GitHub">Star</GitHubButton>
+                <GitHubButton href="https://www.gitlab.com/ajavid88/KenarGozar" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-show-count="true" aria-label="Star ajavid88/KenarGozar on Gitlab">Star</GitlabButton>
             </span>
           <br />
             <div className="text-center">
-                <a href="https://ircf.space/contacts#donate" target="_blank" className="btn btn-link btn-normal btn-lg btn-outline donateLink">☕</a>
+                <a href="https://www.turkur.ir/contacts#donate" target="_blank" className="btn btn-link btn-normal btn-lg btn-outline donateLink">☕</a>
             </div>
         </footer>
       </div>
