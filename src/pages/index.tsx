@@ -367,14 +367,22 @@ const Home: NextPage = () => {
           </div>
           <div className="clearfix"></div>©{" "}
           <a href="https://gitlab.com/ajavid88/KenarGozar" target="_blank">
-            Kiomarzsss
+            ajavid88
           </a>
           , <a href="https://www.turkur.ir" target="_blank">
-            IRCF
-          </a>, VahidFarid, goldSrc
-          <br />
+            TurKur
+          </a>, Javid
+          <br /><a
+  href="https://gitlab.com/ajavid88/KenarGozar/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center justify-center rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-700"
+>
+  GitLab
+</a>
+          
             <span dir="ltr" className={"starBtn"}>
-                <GitHubButton href="https://www.gitlab.com/ajavid88/KenarGozar" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-show-count="true" aria-label="Star ajavid88/KenarGozar on Gitlab">Star</GitlabButton>
+                <GitHubButton href="https://www.github.com/ajavid88/KenarGozar" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-show-count="true" aria-label="Star ajavid88/KenarGozar on Github">Star</GitHubButton>
             </span>
           <br />
             <div className="text-center">
